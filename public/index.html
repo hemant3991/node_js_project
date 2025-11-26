@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store API - Interactive Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Book Store API Demo</h1>
+            <p>Interactive demonstration of all 13 API tasks</p>
+        </header>
+
+        <main>
+            <!-- Task 1: Get All Books -->
+            <section class="task-section">
+                <h2>Task 1: Get All Books</h2>
+                <button onclick="getAllBooks()">Get All Books</button>
+                <div id="all-books-result" class="result"></div>
+            </section>
+
+            <!-- Task 2: Get Book by ISBN -->
+            <section class="task-section">
+                <h2>Task 2: Get Book by ISBN</h2>
+                <input type="text" id="isbn-input" placeholder="Enter ISBN (e.g., 978-3-16-148410-0)">
+                <button onclick="getBookByISBN()">Get Book</button>
+                <div id="isbn-result" class="result"></div>
+            </section>
+
+            <!-- Task 3: Get Books by Author -->
+            <section class="task-section">
+                <h2>Task 3: Get Books by Author</h2>
+                <input type="text" id="author-input" placeholder="Enter author name (e.g., J.K. Rowling)">
+                <button onclick="getBooksByAuthor()">Get Books</button>
+                <div id="author-result" class="result"></div>
+            </section>
+
+            <!-- Task 4: Get Books by Title -->
+            <section class="task-section">
+                <h2>Task 4: Get Books by Title</h2>
+                <input type="text" id="title-input" placeholder="Enter title (e.g., Harry Potter)">
+                <button onclick="getBooksByTitle()">Get Books</button>
+                <div id="title-result" class="result"></div>
+            </section>
+
+            <!-- Task 5: Get Book Review -->
+            <section class="task-section">
+                <h2>Task 5: Get Book Review</h2>
+                <input type="text" id="review-isbn-input" placeholder="Enter ISBN for review">
+                <button onclick="getBookReview()">Get Review</button>
+                <div id="review-result" class="result"></div>
+            </section>
+
+            <!-- Task 6: Register New User -->
+            <section class="task-section">
+                <h2>Task 6: Register New User</h2>
+                <div class="form-group">
+                    <input type="text" id="reg-username" placeholder="Username">
+                    <input type="email" id="reg-email" placeholder="Email">
+                    <input type="password" id="reg-password" placeholder="Password">
+                </div>
+                <button onclick="registerUser()">Register</button>
+                <div id="register-result" class="result"></div>
+            </section>
+
+            <!-- Task 7: Login User -->
+            <section class="task-section">
+                <h2>Task 7: Login User</h2>
+                <div class="form-group">
+                    <input type="text" id="login-username" placeholder="Username">
+                    <input type="password" id="login-password" placeholder="Password">
+                </div>
+                <button onclick="loginUser()">Login</button>
+                <div id="login-result" class="result"></div>
+            </section>
+
+            <!-- Task 8: Add/Modify Review -->
+            <section class="task-section">
+                <h2>Task 8: Add/Modify Review</h2>
+                <div class="form-group">
+                    <input type="text" id="review-isbn-modify" placeholder="ISBN">
+                    <input type="number" id="review-rating" placeholder="Rating (1-5)" min="1" max="5">
+                    <textarea id="review-comment" placeholder="Review comment"></textarea>
+                    <input type="text" id="review-token" placeholder="Auth Token">
+                </div>
+                <button onclick="addModifyReview()">Add/Modify Review</button>
+                <div id="modify-review-result" class="result"></div>
+            </section>
+
+            <!-- Task 9: Delete Review -->
+            <section class="task-section">
+                <h2>Task 9: Delete Review</h2>
+                <div class="form-group">
+                    <input type="text" id="delete-review-isbn" placeholder="ISBN">
+                    <input type="text" id="delete-review-token" placeholder="Auth Token">
+                </div>
+                <button onclick="deleteReview()">Delete Review</button>
+                <div id="delete-review-result" class="result"></div>
+            </section>
+
+            <!-- Task 10: Async Callback -->
+            <section class="task-section">
+                <h2>Task 10: Get All Books (Async Callback)</h2>
+                <button onclick="getAllBooksCallback()">Get Books with Callback</button>
+                <div id="callback-result" class="result"></div>
+            </section>
+
+            <!-- Task 11: Promise Search -->
+            <section class="task-section">
+                <h2>Task 11: Search by ISBN (Promise)</h2>
+                <input type="text" id="promise-isbn" placeholder="Enter ISBN">
+                <button onclick="searchByISBPromise()">Search with Promise</button>
+                <div id="promise-result" class="result"></div>
+            </section>
+
+            <!-- Task 12: Async/Await Author Search -->
+            <section class="task-section">
+                <h2>Task 12: Search by Author (Async/Await)</h2>
+                <input type="text" id="async-author" placeholder="Enter author">
+                <button onclick="searchByAuthorAsync()">Search with Async/Await</button>
+                <div id="async-author-result" class="result"></div>
+            </section>
+
+            <!-- Task 13: Async/Await Title Search -->
+            <section class="task-section">
+                <h2>Task 13: Search by Title (Async/Await)</h2>
+                <input type="text" id="async-title" placeholder="Enter title">
+                <button onclick="searchByTitleAsync()">Search with Async/Await</button>
+                <div id="async-title-result" class="result"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Node.js Book Store API Project - All 13 Tasks Implemented</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
